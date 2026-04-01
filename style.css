@@ -1,0 +1,130 @@
+/* 1. Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body Ayarları */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Hocanın istediği linear-gradient */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* 3. Kart Konteyneri */
+.cards-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/* 4. Temel Kart Tasarımı */
+.card {
+    background-color: white;
+    width: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Kart Üst Bölüm */
+.card-image {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-image img {
+    width: 120px; /* Logoların boyutu */
+    height: auto;
+    object-fit: contain; /* Oranları bozmadan sığdırır */
+}
+
+/* Arka Plan Renkleri */
+.is-css { background-color: #e3f2fd; }
+.is-js { background-color: #fffde7; }
+.is-ux { background-color: #f3e5f5; }
+
+/* Yazı Alanları */
+.card-content {
+    padding: 24px;
+    flex-grow: 1;
+}
+
+.card-category {
+    font-size: 12px;
+    font-weight: 700;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.card-description {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Alt Bölüm */
+.card-footer {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #f0f0f0;
+}
+
+.card-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+}
+
+.card-price span {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888;
+}
+
+/* Butonlar */
+.card-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    transition: opacity 0.2s;
+}
+
+.card-button:hover {
+    opacity: 0.9;
+}
+
+.card-button.is-css { background-color: #1565c0; }
+.card-button.is-js { background-color: #fbc02d; color: #333; }
+.card-button.is-ux { background-color: #7b1fa2; }
